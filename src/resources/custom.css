@@ -1,54 +1,107 @@
-/* :root {
+:root {
   /*
-  /* Example setup for custom colors */
-  /* Generate at: https://once-ui.com/customize */
-  /*
-  --scheme-brand-100: #08002f;
-  --scheme-brand-200:  #04025c;
-  --scheme-brand-300:  #1f398e;
-  --scheme-brand-400:  #3856ae;
-  --scheme-brand-500:  #5071cc;
-  --scheme-brand-600:  #6f94f1;
-  --scheme-brand-700:  #8db3ff;
-  --scheme-brand-800:  #b2dbff;
-  --scheme-brand-900:  #bfe8ff;
-  --scheme-brand-1000: #ccf6ff;
-  --scheme-brand-1100: #d2fcff;
-  --scheme-brand-1200: #d2fcff;
-  --scheme-brand-600-10: rgba(111,148,241,0.1);
-  --scheme-brand-600-30: rgba(111,148,241,0.3);
-  --scheme-brand-600-50: rgba(111,148,241,0.5);
+  /* Black and White Color Scheme */
+  /* Custom brand colors - pure black to white */
+  --scheme-brand-100: #000000;
+  --scheme-brand-200: #0a0a0a;
+  --scheme-brand-300: #1a1a1a;
+  --scheme-brand-400: #2a2a2a;
+  --scheme-brand-500: #404040;
+  --scheme-brand-600: #606060;
+  --scheme-brand-700: #808080;
+  --scheme-brand-800: #a0a0a0;
+  --scheme-brand-900: #c0c0c0;
+  --scheme-brand-1000: #e0e0e0;
+  --scheme-brand-1100: #f0f0f0;
+  --scheme-brand-1200: #ffffff;
+  --scheme-brand-600-10: rgba(96, 96, 96, 0.1);
+  --scheme-brand-600-30: rgba(96, 96, 96, 0.3);
+  --scheme-brand-600-50: rgba(96, 96, 96, 0.5);
 
-  --scheme-accent-100:  #030b10;
-  --scheme-accent-200:  #0d181d;
-  --scheme-accent-300:  #364248;
-  --scheme-accent-400:  #505d64;
-  --scheme-accent-500:  #69777e;
-  --scheme-accent-600:  #8a989f;
-  --scheme-accent-700:  #a8b7bf;
-  --scheme-accent-800:  #c8d7df;
-  --scheme-accent-900:  #d5e4ec;
-  --scheme-accent-1000: #e2f1f9;
-  --scheme-accent-1100: #e9f8ff;
-  --scheme-accent-1200: #efffff;
-  --scheme-accent-600-10: rgba(138,152,159,0.1);
-  --scheme-accent-600-30: rgba(138,152,159,0.3);
-  --scheme-accent-600-50: rgba(138,152,159,0.5);
+  /* Accent colors - also black and white */
+  --scheme-accent-100: #000000;
+  --scheme-accent-200: #0a0a0a;
+  --scheme-accent-300: #1a1a1a;
+  --scheme-accent-400: #2a2a2a;
+  --scheme-accent-500: #404040;
+  --scheme-accent-600: #606060;
+  --scheme-accent-700: #808080;
+  --scheme-accent-800: #a0a0a0;
+  --scheme-accent-900: #c0c0c0;
+  --scheme-accent-1000: #e0e0e0;
+  --scheme-accent-1100: #f0f0f0;
+  --scheme-accent-1200: #ffffff;
+  --scheme-accent-600-10: rgba(96, 96, 96, 0.1);
+  --scheme-accent-600-30: rgba(96, 96, 96, 0.3);
+  --scheme-accent-600-50: rgba(96, 96, 96, 0.5);
 
-  --scheme-neutral-100:  #020b10;
-  --scheme-neutral-200:  #0b181d;
-  --scheme-neutral-300:  #344248;
-  --scheme-neutral-400:  #4f5d64;
-  --scheme-neutral-500:  #68777e;
-  --scheme-neutral-600:  #89989f;
-  --scheme-neutral-700:  #a7b7be;
-  --scheme-neutral-800:  #c7d7df;
-  --scheme-neutral-900:  #d4e4ec;
-  --scheme-neutral-1000: #e1f2f9;
-  --scheme-neutral-1100: #e7f8ff;
-  --scheme-neutral-1200: #eeffff;
-  --scheme-neutral-600-10: rgba(137,152,159,0.1);
-  --scheme-neutral-600-30: rgba(137,152,159,0.3);
-  --scheme-neutral-600-50: rgba(137,152,159,0.5);
-  /*
-}*/
+  /* Neutral colors - pure black to white */
+  --scheme-neutral-100: #000000;
+  --scheme-neutral-200: #0a0a0a;
+  --scheme-neutral-300: #1a1a1a;
+  --scheme-neutral-400: #2a2a2a;
+  --scheme-neutral-500: #404040;
+  --scheme-neutral-600: #606060;
+  --scheme-neutral-700: #808080;
+  --scheme-neutral-800: #a0a0a0;
+  --scheme-neutral-900: #c0c0c0;
+  --scheme-neutral-1000: #e0e0e0;
+  --scheme-neutral-1100: #f0f0f0;
+  --scheme-neutral-1200: #ffffff;
+  --scheme-neutral-600-10: rgba(96, 96, 96, 0.1);
+  --scheme-neutral-600-30: rgba(96, 96, 96, 0.3);
+  --scheme-neutral-600-50: rgba(96, 96, 96, 0.5);
+}
+
+/* Enhanced black and white theme styling */
+[data-theme="light"] {
+  --scheme-page-background: #ffffff;
+  --scheme-page-on-background: #000000;
+  --scheme-surface-background: rgba(255, 255, 255, 0.8);
+  --scheme-surface-on-background: #000000;
+}
+
+[data-theme="dark"] {
+  --scheme-page-background: #000000;
+  --scheme-page-on-background: #ffffff;
+  --scheme-surface-background: rgba(0, 0, 0, 0.8);
+  --scheme-surface-on-background: #ffffff;
+}
+
+/* Enhanced contrast for better readability */
+[data-theme="light"] {
+  --scheme-neutral-on-background-strong: #000000;
+  --scheme-neutral-on-background-default: #1a1a1a;
+  --scheme-neutral-on-background-weak: #404040;
+  --scheme-neutral-alpha-strong: rgba(0, 0, 0, 0.9);
+  --scheme-neutral-alpha-medium: rgba(0, 0, 0, 0.6);
+  --scheme-neutral-alpha-weak: rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] {
+  --scheme-neutral-on-background-strong: #ffffff;
+  --scheme-neutral-on-background-default: #e0e0e0;
+  --scheme-neutral-on-background-weak: #a0a0a0;
+  --scheme-neutral-alpha-strong: rgba(255, 255, 255, 0.9);
+  --scheme-neutral-alpha-medium: rgba(255, 255, 255, 0.6);
+  --scheme-neutral-alpha-weak: rgba(255, 255, 255, 0.3);
+}
+
+/* Enhanced brand colors for black and white theme */
+[data-theme="light"] {
+  --scheme-brand-on-background-strong: #000000;
+  --scheme-brand-on-background-default: #1a1a1a;
+  --scheme-brand-on-background-weak: #404040;
+  --scheme-brand-background-strong: #f0f0f0;
+  --scheme-brand-background-default: #e0e0e0;
+  --scheme-brand-background-weak: #c0c0c0;
+}
+
+[data-theme="dark"] {
+  --scheme-brand-on-background-strong: #ffffff;
+  --scheme-brand-on-background-default: #e0e0e0;
+  --scheme-brand-on-background-weak: #a0a0a0;
+  --scheme-brand-background-strong: #1a1a1a;
+  --scheme-brand-background-default: #2a2a2a;
+  --scheme-brand-background-weak: #404040;
+}

@@ -2,9 +2,40 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.3s ease;
   
   svg {
     width: 1em;
     height: 1em;
+  }
+  
+  &:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Make light theme more prominent */
+  &[data-theme="light"] {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 8px;
+    
+    &:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+  }
+  
+  /* Dark theme styling */
+  &[data-theme="dark"] {
+    background: rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 8px;
+    
+    &:hover {
+      background: rgba(0, 0, 0, 0.2);
+      border-color: rgba(0, 0, 0, 0.4);
+    }
   }
 }

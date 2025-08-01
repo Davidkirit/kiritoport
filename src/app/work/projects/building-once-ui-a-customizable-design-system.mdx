@@ -1,45 +1,40 @@
 ---
-title: "Building Once UI, a Customizable Design System"
-publishedAt: "2024-04-08"
-summary: "Development of a flexible and highly customizable design system using Next.js for front-end and Figma for design collaboration."
+title: "DPOA (Decentralized Proof of Authenticity)"
+publishedAt: "Apr 2025"
+summary: "Irys storage Usage."
 images:
-  - "/images/projects/project-01/cover-01.jpg"
-  - "/images/projects/project-01/cover-02.jpg"
-  - "/images/projects/project-01/cover-03.jpg"
-  - "/images/projects/project-01/cover-04.jpg"
+  - "/images/projects/project-01/dpoa.png"
+  - "/images/projects/project-01/irys.jpg"
+
 team:
-  - name: "Selene Yu"
-    role: "Software Engineer"
-    avatar: "/images/avatar.jpg"
-    linkedIn: "https://www.linkedin.com/company/once-ui/"
-  - name: "Jane Smith"
-    role: "Product Manager"
-    avatar: "/images/projects/project-01/avatar-01.jpg"
-    linkedIn: "https://www.linkedin.com/company/once-ui/"
+  - name: "Kirito"
+    role: "Software Developer"
+    avatar: "/images/KIRITO.png"
+    linkedIn: "https://www.linkedin.com/in/david-babalola-096510258"
 ---
 
 ## Overview
 
-Development of a flexible and highly customizable design system using Next.js for front-end and Figma for design collaboration.
+DPOA was built to tackle the rising issue of content forgery and intellectual property theft in a decentralized world. The mission was to create a web app that allows users to upload, timestamp, and verify the authenticity of any digital file using blockchain-based storage. By leveraging Irys (Arweave), users gain permanent and verifiable proof of existence—no middlemen, no centralized gatekeepers.
 
 ## Key Features
 
-- **Component Library**: Built a set of modular, reusable UI components using React and styled-components in Next.js, focusing on accessibility and responsiveness.
-- **Theming and Customization**: Integrated a theming system that allows easy switching and customization of color palettes, typography, and layout styles using CSS variables and Figma tokens.
-- **Figma Integration**: Collaborated closely with designers by setting up a shared design library in Figma. This library was synchronized with the codebase, ensuring design handoffs were seamless and that design tokens remained consistent across both platforms.
-- **Documentation and Usage Guidelines**: Developed comprehensive documentation with Storybook to showcase components, usage patterns, and best practices, ensuring the design system is easy to adopt by other teams.
+- **Drag-and-Drop File Upload**: Built a clean UI using React Dropzone where users can upload images, documents, or videos for authenticity proof.
+- **Decentralized Storage via Irys**: Files are uploaded to Irys (powered by Arweave), making the content immutable and publicly verifiable forever.
+- **Proof Verification Tool**: Developed a /verify page where anyone can check the authenticity of a file by uploading it or pasting its content hash.
+- **Wallet Authentication**: Integrated a “Connect Wallet” system so users can link their on-chain identity to their uploads.
 
 ## Technologies Used
 
 - **Next.js**: For fast, server-rendered React applications.
-- **Figma**: For creating and managing design assets and prototypes.
-- **Styled-Components**: For styling React components with a modular, themable approach.
-- **Storybook**: For building an interactive, documented component library.
+- **Typescript**:To enforce strong types and error handling.
+- **Irys SDK**: For secure, decentralized file uploads to Arweave.
+- **React Dropzone**: For seamless drag-and-drop file handling.
 
 ## Challenges and Learnings
 
-One key challenge was balancing the need for flexibility with the desire to maintain design consistency. The solution involved creating well-defined design tokens and establishing clear guidelines for when and how components could be customized. Additionally, setting up effective collaboration workflows between designers and developers using Figma and Git was a learning experience that greatly improved the process.
+One challenge was designing an authenticity verification system that didn't rely on a central database. Solving this required leveraging the content hash (transaction ID) as a proof mechanism and making it user-friendly. Also, ensuring a smooth user experience while dealing with asynchronous blockchain writes and uploads took some balancing.
 
 ## Outcome
 
-The design system is now actively used across multiple projects, leading to faster development cycles, fewer design inconsistencies, and improved collaboration between design and development teams. It has become a foundation for scaling our products efficiently while ensuring a cohesive user experience.
+DPOA empowers creators, artists, and researchers to timestamp and prove content originality in under a minute. It bridges web3 usability and real-world problems, proving how decentralized tech can solve legal and trust-based challenges efficiently. It’s now serving as a foundational layer for projects that require document certification, media authenticity, and NFT provenance.
